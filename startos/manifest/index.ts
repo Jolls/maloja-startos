@@ -13,7 +13,7 @@ export const manifest = setupManifest({
   volumes: ['main'],
   images: {
     maloja: {
-      source: { dockerTag: 'krateng/maloja:3.2.10' },
+      source: { dockerTag: 'krateng/maloja:3.2.12' },
       arch: ['x86_64', 'aarch64'],
     },
   },
