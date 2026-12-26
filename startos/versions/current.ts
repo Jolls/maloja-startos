@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '3.2.12:0',
+  version: '3.2.13:0',
   releaseNotes: {
     en_US:
-      'Updates Maloja to 3.2.12, which fixes a cross-site scripting flaw in the manual scrobble search and blocks artwork downloads from reaching local network addresses.',
+      'Updates Maloja to 3.2.13, which generates scrobbler session keys with a secure random source and stops failed logins with fake tokens from blocking real ones.',
     es_ES:
-      'Actualiza Maloja a 3.2.12, que corrige una vulnerabilidad de cross-site scripting en la búsqueda de scrobbles manuales e impide que las descargas de portadas lleguen a direcciones de la red local.',
+      'Actualiza Maloja a 3.2.13, que genera las claves de sesión de los scrobblers con una fuente aleatoria segura e impide que los inicios de sesión fallidos con tokens falsos bloqueen los legítimos.',
     de_DE:
-      'Aktualisiert Maloja auf 3.2.12. Behebt eine Cross-Site-Scripting-Lücke in der Suche für manuelle Scrobbles und verhindert, dass Cover-Downloads Adressen im lokalen Netzwerk erreichen.',
+      'Aktualisiert Maloja auf 3.2.13. Erzeugt Sitzungsschlüssel für Scrobbler mit einer sicheren Zufallsquelle und verhindert, dass fehlgeschlagene Anmeldungen mit gefälschten Tokens echte blockieren.',
     pl_PL:
-      'Aktualizuje Maloję do wersji 3.2.12, która naprawia lukę cross-site scripting w wyszukiwarce ręcznych scrobbli i blokuje pobieranie okładek z adresów sieci lokalnej.',
+      'Aktualizuje Maloję do wersji 3.2.13, która generuje klucze sesji scrobblerów za pomocą bezpiecznego źródła losowości i sprawia, że nieudane logowania z fałszywymi tokenami nie blokują prawdziwych.',
     fr_FR:
-      'Met à jour Maloja vers 3.2.12, qui corrige une faille de cross-site scripting dans la recherche de scrobbles manuels et empêche les téléchargements de pochettes d’atteindre des adresses du réseau local.',
+      'Met à jour Maloja vers 3.2.13, qui génère les clés de session des scrobblers avec une source aléatoire sûre et empêche les connexions échouées avec de faux jetons de bloquer les vraies.',
   },
   migrations: {
     up: async ({ effects }) => {},
